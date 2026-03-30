@@ -1,0 +1,1 @@
+- [City Simulator Project](project_city_simulator.md) — Museum kiosk 3D city sim, 24 vars, Vite+R3F+Zustand, offline SPA, arch decided 2026-03-30

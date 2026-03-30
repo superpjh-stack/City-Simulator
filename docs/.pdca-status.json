@@ -1,0 +1,291 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-03-30T02:07:13.296Z",
+  "activeFeatures": [
+    "CIty-Simulator",
+    "data",
+    "engine",
+    "store",
+    "scene",
+    "audio"
+  ],
+  "primaryFeature": "CIty-Simulator",
+  "features": {
+    "CIty-Simulator": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:03:53.963Z",
+        "lastUpdated": "2026-03-30T02:07:13.296Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\App.tsx"
+    },
+    "data": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:06:03.489Z",
+        "lastUpdated": "2026-03-30T02:02:14.219Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\data\\scenarios.ts"
+    },
+    "engine": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:06:46.156Z",
+        "lastUpdated": "2026-03-30T01:06:46.156Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\engine\\simulation.worker.ts"
+    },
+    "store": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:07:04.956Z",
+        "lastUpdated": "2026-03-30T01:07:04.956Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\store\\simulationStore.ts"
+    },
+    "scene": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:07:54.555Z",
+        "lastUpdated": "2026-03-30T01:45:19.787Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\scene\\CityScene.tsx"
+    },
+    "audio": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-30T01:43:32.715Z",
+        "lastUpdated": "2026-03-30T01:43:32.715Z"
+      },
+      "lastFile": "C:\\gerardo\\01 SmallSF\\CIty-Simulator\\src\\audio\\soundEngine.ts"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-03-30T00:18:06.519Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-03-30T02:07:13.296Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-03-30T01:03:53.963Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:04:29.769Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:04:40.254Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:05:42.518Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:06:03.489Z",
+      "feature": "data",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:06:46.156Z",
+      "feature": "engine",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:07:04.956Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:07:54.555Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:08:33.187Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:09:10.900Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:09:25.930Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:09:31.623Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:17:29.828Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:17:41.743Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:17:46.835Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:17:52.229Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:17:59.270Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:18:13.328Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:18:28.265Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:18:33.561Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:19:15.699Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:21:14.016Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:30:24.772Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:43:32.715Z",
+      "feature": "audio",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:44:23.503Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:45:01.174Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T01:45:19.787Z",
+      "feature": "scene",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T02:02:14.219Z",
+      "feature": "data",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T02:02:31.230Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T02:03:19.310Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-30T02:07:13.296Z",
+      "feature": "CIty-Simulator",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
