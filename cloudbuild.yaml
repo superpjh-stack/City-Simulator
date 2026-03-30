@@ -4,7 +4,7 @@ steps:
     args:
       - build
       - '-t'
-      - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$COMMIT_SHA'
+      - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$SHORT_SHA'
       - '-t'
       - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:latest'
       - '.'
@@ -23,7 +23,7 @@ steps:
       - run
       - deploy
       - city-simulator
-      - '--image=asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$COMMIT_SHA'
+      - '--image=asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$SHORT_SHA'
       - '--region=asia-northeast3'
       - '--platform=managed'
       - '--allow-unauthenticated'
@@ -35,7 +35,7 @@ steps:
       - '--project=$PROJECT_ID'
 
 images:
-  - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$COMMIT_SHA'
+  - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:$SHORT_SHA'
   - 'asia-northeast3-docker.pkg.dev/$PROJECT_ID/city-simulator/app:latest'
 
 options:
